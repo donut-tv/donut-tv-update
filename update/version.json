@@ -1,10 +1,10 @@
 {
-  "version": "26.6.8",
+  "version": "26.6.9",
   "apk": "https://ghproxy.net/https://raw.githubusercontent.com/donut-tv/donut-tv-update/main/update/donut.apk",
   "notes": [
-    "儿童模式：定时只管看视频",
-    "新增答题比赛：10 题一轮",
-    "焦点修复：方向键不再穿层",
-    "返回键一次退出当前界面"
+    "答题比赛升级：1293 题题库，新增挑战难题、段位与排行榜",
+    "儿童模式：小学到高中按学段答题，家庭成员分榜",
+    "安装包瘦身 64%：壁纸与动态壁纸改为按需在线下载",
+    "支持作者页不再显示金额"
   ]
 }
